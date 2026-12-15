@@ -1,4 +1,5 @@
 # ☕ WakeUp Café — Web App
+Live link - https://wakeupcafe-web.web.app/
 
 A full-stack café ordering web app built with **Vue 3**, **Firebase**, and **jsPDF**. Customers can browse the menu, place orders, track delivery status, and download PDF receipts. Admins manage orders and promo codes from a dedicated dashboard with live analytics.
 
